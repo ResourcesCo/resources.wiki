@@ -16,7 +16,7 @@
 
 ## Global:
 - Main: https://developer.twitter.com/en/docs.html
-- Create Account:
+- Subscribe Account: https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/overview
 - Auth:
 
 ## Tweet:
