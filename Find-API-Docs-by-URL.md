@@ -17,7 +17,7 @@
 
 ## Tweet
 
-- URL pattern: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-update
+- URL pattern: https://twitter.com/:id
 - API: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-update
 - Embed: https://publish.twitter.com/#
 
