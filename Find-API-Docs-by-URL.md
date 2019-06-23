@@ -17,8 +17,14 @@
 
 ## Tweet
 
-- URL pattern: https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/overview
-- API: https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/api-reference
+- URL pattern: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-update
+- API: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-update
 - Embed: https://publish.twitter.com/#
+
+# RingCentral
+
+-URL pattern:
+-API:
+-Embed:
 
 # Google Docs
