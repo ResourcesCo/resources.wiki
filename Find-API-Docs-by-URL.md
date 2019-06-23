@@ -33,6 +33,6 @@
 - Auth:
 
 ## Create Document:
-- URL pattern: 
-- API:
-- Embed:
+- URL pattern: https://docs.googleapis.com/:v1/:documents
+- API: https://developers.google.com/docs/api/reference/rest/v1/documents/create
+- EmbeddedObject: https://developers.google.com/docs/api/reference/rest/v1/EmbeddedObject
