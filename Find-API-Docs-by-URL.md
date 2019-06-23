@@ -1,13 +1,11 @@
 # GitHub
 
 ## Global:
-
 - Main: https://developer.github.com/v3/
 - Create account:
 - Auth: https://developer.github.com/apps/building-github-apps/identifying-and-authorizing-users-for-github-apps/
 
 ## User
-
 - URL pattern: https://github.com/:user
 - API: https://developer.github.com/v3/users/
 
@@ -16,13 +14,17 @@
 
 # Twitter
 
-## Tweet
+## Global:
+- Main:
+- Create Account:
+- Auth:
 
+## Tweet
 - URL pattern: https://twitter.com/:user/status/:id
 - API: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id
 - Embed: https://publish.twitter.com/#
 
-### Oembed
+## Oembed
 - URL pattern: https://publish.twitter.com/oembed
 - Oembed: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-oembed
 
