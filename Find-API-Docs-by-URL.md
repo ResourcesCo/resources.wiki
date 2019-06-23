@@ -17,8 +17,8 @@
 
 ## Tweet
 
-- URL pattern:
-- API:
-- Embed:
+- URL pattern: https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/overview
+- API: https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/api-reference
+- Embed: https://publish.twitter.com/#
 
 # Google Docs
