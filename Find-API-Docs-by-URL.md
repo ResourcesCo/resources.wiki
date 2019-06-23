@@ -39,5 +39,6 @@
 
 #Slack
 
-## Global: https://api.slack.com/
+## Global: 
+- URL pattern: https://api.slack.com/
 ## User:
