@@ -21,10 +21,7 @@
 - API: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id
 - Embed: https://publish.twitter.com/#
 
-# RingCentral
-
--URL pattern:
--API:
--Embed:
+- URL patter: https://publish.twitter.com/oembed
+- Oembed: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-oembed
 
 # Google Docs
