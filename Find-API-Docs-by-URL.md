@@ -31,3 +31,8 @@
 - Main: https://developers.google.com/docs/api/
 - Create Account:
 - Auth:
+
+## Create Document:
+- URL pattern: 
+- API:
+- Embed:
