@@ -12,6 +12,7 @@
 - API: https://developer.github.com/v3/users/
 
 ## Repo
+- API: https://developer.github.com/v3/repos/
 
 # Twitter
 
