@@ -15,7 +15,7 @@
 # Twitter
 
 ## Global:
-- Main:
+- Main: https://developer.twitter.com/en/docs.html
 - Create Account:
 - Auth:
 
