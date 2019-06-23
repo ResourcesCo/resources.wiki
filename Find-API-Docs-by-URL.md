@@ -21,7 +21,7 @@
 - API: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id
 - Embed: https://publish.twitter.com/#
 
-- URL patter: https://publish.twitter.com/oembed
+- URL pattern: https://publish.twitter.com/oembed
 - Oembed: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-oembed
 
 # Google Docs
