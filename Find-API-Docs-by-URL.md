@@ -26,3 +26,8 @@
 - Oembed: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-oembed
 
 # Google Docs
+
+## Global:
+- Main: https://developers.google.com/docs/api/
+- Create Account:
+- Auth:
