@@ -4,7 +4,7 @@
 
 - Main: https://developer.github.com/v3/
 - Create account:
-- Auth:
+- Auth: https://developer.github.com/apps/building-github-apps/identifying-and-authorizing-users-for-github-apps/
 
 ## User
 
