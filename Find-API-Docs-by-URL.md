@@ -16,7 +16,7 @@
 
 ## Global:
 - Main: https://developer.twitter.com/en/docs.html
-- Auth:
+- Auth: https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference/get-account-verify_credentials
 
 ## User:
 - Subscribe Account: https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/overview
