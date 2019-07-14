@@ -16,8 +16,10 @@
 
 ## Global:
 - Main: https://developer.twitter.com/en/docs.html
-- Subscribe Account: https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/overview
 - Auth:
+
+## User:
+- Subscribe Account: https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/overview
 
 ## Tweet:
 - URL pattern: https://twitter.com/:user/status/:id
