@@ -31,7 +31,7 @@
 
 ## Global:
 - Main: https://developers.google.com/docs/api/
-- Create Account:
+- Create Account: https://support.google.com/accounts/answer/27441?hl=en
 - Auth:
 
 ## Create Document:
