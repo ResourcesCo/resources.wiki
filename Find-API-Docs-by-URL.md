@@ -53,6 +53,6 @@
 
 ## Global:
 - URL pattern: https://www.dropbox.com/developers/documentation/http/documentation
-- Auth: 
+- Auth: https://www.dropbox.com/developers/documentation/http/documentation#auth-token-from_oauth1
 - Api:
 
