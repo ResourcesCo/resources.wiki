@@ -2,7 +2,7 @@
 
 ## Global:
 - Main: https://developer.github.com/v3/
-- Create account:
+- Create account: https://github.com/join
 - Auth: https://developer.github.com/apps/building-github-apps/identifying-and-authorizing-users-for-github-apps/
 
 ## User:
