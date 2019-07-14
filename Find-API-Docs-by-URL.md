@@ -44,5 +44,6 @@
 ## Global: 
 - URL pattern: https://api.slack.com/
 - Auth: https://api.slack.com/docs/oauth
+- API: https://api.slack.com/web
 
 ## User:
