@@ -73,6 +73,9 @@
 - Main: https://developers.kakao.com/docs
 - Rest API: https://developers.kakao.com/docs/restapi
 
+## User:
+-Auth: https://developers.kakao.com/docs/restapi/user-management
+
 # Chrome App
 ## Global:
 - Main: https://developer.chrome.com/apps/about_apps
