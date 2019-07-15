@@ -73,9 +73,9 @@
 - Main: https://developers.kakao.com/docs
 - Rest API: https://developers.kakao.com/docs/restapi
 
-# Chrome Notifications
+# Chrome App
 ## Global:
-- Main: https://developer.chrome.com/apps/notifications
+- Main: https://developer.chrome.com/apps/about_apps
 
 ## User:
 - Auth: https://developer.chrome.com/apps/app_identity
