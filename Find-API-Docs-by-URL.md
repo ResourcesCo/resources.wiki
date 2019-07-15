@@ -59,3 +59,6 @@
 # Google Geocoding
 - URL Pattern: https://developers.google.com/maps/documentation/geocoding/start
 
+# Kakao
+- URL Pattern: https://developers.gigya.com/display/GD/Kakao
+
