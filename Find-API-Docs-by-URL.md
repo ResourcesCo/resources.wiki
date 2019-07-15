@@ -62,7 +62,7 @@
 - Auth: https://www.dropbox.com/developers/documentation/http/documentation#auth-token-from_oauth1
 - API Migration: https://www.dropbox.com/developers/reference/migration-guide?_tk=guides_lp&_ad=deepdive8&_camp=v2
 
-# Google Geocoding
+# Google Docs 
 
 ## Global:
 - Main: https://developers.google.com/maps/documentation/geocoding/start
@@ -79,5 +79,9 @@
 - API: https://developer.chrome.com/apps/api_index
 ## User:
 - Auth: https://developer.chrome.com/apps/app_identity
+
+# Google APIs
+## Global:
+- Main: https://developers.google.com/products/?csw=1
 
 
