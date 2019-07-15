@@ -76,7 +76,7 @@
 # Chrome App
 ## Global:
 - Main: https://developer.chrome.com/apps/about_apps
-
+- API: https://developer.chrome.com/apps/api_index
 ## User:
 - Auth: https://developer.chrome.com/apps/app_identity
 
