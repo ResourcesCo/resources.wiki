@@ -71,4 +71,3 @@
 - Rest API: https://developers.kakao.com/docs/restapi
 
 
-***
