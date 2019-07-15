@@ -52,6 +52,9 @@
 ## User:
 - Create Account: https://api.slack.com/scim
 
+## Messaging:
+- URL Pattern: https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference
+
 # Dropbox
 
 ## Global:
