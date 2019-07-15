@@ -56,3 +56,6 @@
 - Auth: https://www.dropbox.com/developers/documentation/http/documentation#auth-token-from_oauth1
 - Api:
 
+# Google Geocoding
+- URL Pattern: https://developers.google.com/maps/documentation/geocoding/start
+
