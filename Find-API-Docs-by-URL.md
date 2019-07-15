@@ -45,7 +45,7 @@
 # Slack
 
 ## Global: 
-- URL pattern: https://api.slack.com/
+- Main: https://api.slack.com/
 - Auth: https://api.slack.com/docs/oauth
 - API: https://api.slack.com/web
 
@@ -55,19 +55,19 @@
 # Dropbox
 
 ## Global:
-- URL pattern: https://www.dropbox.com/developers/reference
+- Main: https://www.dropbox.com/developers/reference
 - Auth: https://www.dropbox.com/developers/documentation/http/documentation#auth-token-from_oauth1
 - API Migration: https://www.dropbox.com/developers/reference/migration-guide?_tk=guides_lp&_ad=deepdive8&_camp=v2
 
 # Google Geocoding
 
 ## Global:
-- URL Pattern: https://developers.google.com/maps/documentation/geocoding/start
+- Main: https://developers.google.com/maps/documentation/geocoding/start
 - API Key: https://developers.google.com/maps/documentation/geocoding/get-api-key
 
 # Kakao
 ## Global:
-- URL Pattern: https://developers.kakao.com/docs
+- Main: https://developers.kakao.com/docs
 - Rest API: https://developers.kakao.com/docs/restapi
 
 
