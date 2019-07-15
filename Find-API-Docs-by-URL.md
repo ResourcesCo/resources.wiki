@@ -61,4 +61,5 @@
 
 # Kakao
 - URL Pattern: https://developers.kakao.com/docs
+- Rest API: https://developers.kakao.com/docs/restapi
 
