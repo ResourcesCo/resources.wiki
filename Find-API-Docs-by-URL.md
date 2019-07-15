@@ -20,6 +20,7 @@
 
 ## User:
 - Subscribe Account: https://developer.twitter.com/en/docs/accounts-and-users/subscribe-account-activity/overview
+- Manage Account: https://developer.twitter.com/en/docs/accounts-and-users/manage-account-settings/api-reference
 
 ## Tweet:
 - URL pattern: https://twitter.com/:user/status/:id
