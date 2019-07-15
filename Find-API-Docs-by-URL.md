@@ -52,7 +52,7 @@
 # Dropbox
 
 ## Global:
-- URL pattern: https://www.dropbox.com/developers/documentation/http/documentation
+- URL pattern: https://www.dropbox.com/developers/reference
 - Auth: https://www.dropbox.com/developers/documentation/http/documentation#auth-token-from_oauth1
 - Api:
 
