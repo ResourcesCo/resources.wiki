@@ -54,7 +54,7 @@
 ## Global:
 - URL pattern: https://www.dropbox.com/developers/reference
 - Auth: https://www.dropbox.com/developers/documentation/http/documentation#auth-token-from_oauth1
-- Api:
+- API Migration: https://www.dropbox.com/developers/reference/migration-guide?_tk=guides_lp&_ad=deepdive8&_camp=v2
 
 # Google Geocoding
 - URL Pattern: https://developers.google.com/maps/documentation/geocoding/start
