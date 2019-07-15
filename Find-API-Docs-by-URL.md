@@ -60,6 +60,7 @@
 
 ## Global:
 - URL Pattern: https://developers.google.com/maps/documentation/geocoding/start
+- API Key: https://developers.google.com/maps/documentation/geocoding/get-api-key
 
 # Kakao
 ## Global:
