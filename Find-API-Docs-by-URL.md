@@ -57,9 +57,12 @@
 - API Migration: https://www.dropbox.com/developers/reference/migration-guide?_tk=guides_lp&_ad=deepdive8&_camp=v2
 
 # Google Geocoding
+
+## Global:
 - URL Pattern: https://developers.google.com/maps/documentation/geocoding/start
 
 # Kakao
+## Global:
 - URL Pattern: https://developers.kakao.com/docs
 - Rest API: https://developers.kakao.com/docs/restapi
 
