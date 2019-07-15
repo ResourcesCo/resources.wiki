@@ -77,4 +77,7 @@
 ## Global:
 - Main: https://developer.chrome.com/apps/notifications
 
+## User:
+- Auth: https://developer.chrome.com/apps/app_identity
+
 
