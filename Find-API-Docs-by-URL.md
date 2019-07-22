@@ -105,10 +105,10 @@
 
 # IBM Watson
 ## Global:
-- Main:
+- Main: https://cloud.ibm.com/apidocs/assistant
 - API:
 ## User:
-- Auth:
+- Auth: 
 
 
 
