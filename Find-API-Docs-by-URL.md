@@ -92,5 +92,6 @@
 - Main: https://stripe.com/docs/api
 - API:
 ## User:
+- Auth: https://stripe.com/docs/api/authentication
 
 
