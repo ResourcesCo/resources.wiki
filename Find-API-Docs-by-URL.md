@@ -113,7 +113,7 @@
 # Facebook
 ## Global: 
 - Main: https://developers.facebook.com/docs/
-- Create account: 
+- Create account: https://developers.facebook.com/docs/facebook-login/ 
 - Auth: 
 
 ## User:
