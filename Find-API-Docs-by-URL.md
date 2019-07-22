@@ -98,7 +98,7 @@
 # MailChimp
 ## Global: 
 - Main: https://developer.mailchimp.com/documentation/mailchimp/guides/get-started-with-mailchimp-api-3/
-- API:
+- API: https://developer.mailchimp.com/documentation/mailchimp/guides/an-introduction-to-rest/
 ## User:
 - Auth:
 - Create Account:
