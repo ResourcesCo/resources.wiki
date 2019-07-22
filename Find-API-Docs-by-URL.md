@@ -90,7 +90,7 @@
 # Stripe 
 ## Global:
 - Main: https://stripe.com/docs/api
-- API:
+- API Keys: https://stripe.com/docs/keys
 ## User:
 - Auth: https://stripe.com/docs/api/authentication
 
