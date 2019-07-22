@@ -101,7 +101,7 @@
 - API: https://developer.mailchimp.com/documentation/mailchimp/guides/an-introduction-to-rest/
 ## User:
 - Oauth: https://developer.mailchimp.com/documentation/mailchimp/guides/using-oauth-with-self-hosted-integrations/
-- Create Account:
+- Contacts: https://developer.mailchimp.com/documentation/mailchimp/guides/manage-subscribers-with-the-mailchimp-api/
 
 
 
