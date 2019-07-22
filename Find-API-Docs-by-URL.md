@@ -120,6 +120,11 @@
 - URL pattern: 
 - API: 
 
+# MagicLeap
+## Global: https://creator.magicleap.com/learn/guides/creator-portal
+
+# UltimateSoftware
+## Global: https://connect.ultipro.com/documentation#/api
 
 
 
