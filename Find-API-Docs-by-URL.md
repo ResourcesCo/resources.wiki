@@ -131,6 +131,9 @@
 ## Global: 
 - Main: https://connect.ultipro.com/documentation#/api
 
+## User:
+- Auth: https://connect.ultipro.com/documentation#/api/835
+
 
 
 
