@@ -74,7 +74,7 @@
 - Rest API: https://developers.kakao.com/docs/restapi
 
 ## User:
--Auth: https://developers.kakao.com/docs/restapi/user-management
+- Auth: https://developers.kakao.com/docs/restapi/user-management
 
 # Chrome App
 ## Global:
