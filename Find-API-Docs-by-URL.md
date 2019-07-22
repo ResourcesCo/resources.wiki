@@ -103,5 +103,15 @@
 - Oauth: https://developer.mailchimp.com/documentation/mailchimp/guides/using-oauth-with-self-hosted-integrations/
 - Contacts: https://developer.mailchimp.com/documentation/mailchimp/guides/manage-subscribers-with-the-mailchimp-api/
 
+# IBM Watson
+## Global:
+- Main:
+- API:
+## User:
+- Auth:
+
+
+
+
 
 
