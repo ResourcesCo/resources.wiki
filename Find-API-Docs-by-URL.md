@@ -100,7 +100,7 @@
 - Main: https://developer.mailchimp.com/documentation/mailchimp/guides/get-started-with-mailchimp-api-3/
 - API: https://developer.mailchimp.com/documentation/mailchimp/guides/an-introduction-to-rest/
 ## User:
-- Auth:
+- Oauth: https://developer.mailchimp.com/documentation/mailchimp/guides/using-oauth-with-self-hosted-integrations/
 - Create Account:
 
 
