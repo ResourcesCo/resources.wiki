@@ -93,5 +93,6 @@
 - API Keys: https://stripe.com/docs/keys
 ## User:
 - Auth: https://stripe.com/docs/api/authentication
+- Create Account: https://stripe.com/docs/api/accounts/create
 
 
