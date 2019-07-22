@@ -87,4 +87,10 @@
 ## Global:
 - Main: https://developers.google.com/products/?csw=1
 
+# Stripe 
+## Global:
+- Main:
+- API:
+## User:
+
 
