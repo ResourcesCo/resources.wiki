@@ -106,7 +106,7 @@
 # IBM Watson
 ## Global:
 - Main: https://cloud.ibm.com/apidocs/assistant
-- API:
+- API: https://cloud.ibm.com/docs/services/watson?topic=watson-iam
 ## User:
 - Auth: https://cloud.ibm.com/apidocs/assistant#authentication
 
