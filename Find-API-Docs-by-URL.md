@@ -110,6 +110,15 @@
 ## User:
 - Auth: https://cloud.ibm.com/apidocs/assistant#authentication
 
+# Facebook
+## Global: 
+- Main: https://developers.facebook.com/docs/
+- Create account: 
+- Auth: 
+
+## User:
+- URL pattern: 
+- API: 
 
 
 
