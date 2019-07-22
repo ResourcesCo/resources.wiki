@@ -108,7 +108,7 @@
 - Main: https://cloud.ibm.com/apidocs/assistant
 - API:
 ## User:
-- Auth: 
+- Auth: https://cloud.ibm.com/apidocs/assistant#authentication
 
 
 
