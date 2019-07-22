@@ -95,4 +95,13 @@
 - Auth: https://stripe.com/docs/api/authentication
 - Create Account: https://stripe.com/docs/api/accounts/create
 
+# MailChimp
+## Global:
+- Main:
+- API:
+## User:
+- Auth:
+- Create Account:
+
+
 
