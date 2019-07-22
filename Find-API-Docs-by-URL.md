@@ -4,11 +4,11 @@
 
 ## Global:
 - Main: https://developer.github.com/v3/
-- Create account: https://github.com/join
+- Create Account: https://github.com/join
 - Auth: https://developer.github.com/apps/building-github-apps/identifying-and-authorizing-users-for-github-apps/
 
 ## User:
-- URL pattern: https://github.com/:user
+- URL Pattern: https://github.com/:user
 - API: https://developer.github.com/v3/users/
 
 ## Repo:
