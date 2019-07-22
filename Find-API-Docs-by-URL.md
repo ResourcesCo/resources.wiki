@@ -96,8 +96,8 @@
 - Create Account: https://stripe.com/docs/api/accounts/create
 
 # MailChimp
-## Global: https://developer.mailchimp.com/documentation/mailchimp/guides/get-started-with-mailchimp-api-3/
-- Main:
+## Global: 
+- Main: https://developer.mailchimp.com/documentation/mailchimp/guides/get-started-with-mailchimp-api-3/
 - API:
 ## User:
 - Auth:
