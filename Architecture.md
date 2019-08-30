@@ -5,6 +5,8 @@
         - Messages
         - Collections (can be a full collection or just a link to a collection)
         - Commands
+        - Completion/Input engine
+        - Output/Display engine
+  - App commands, such as creating, joining, and switching between channels
 
 Installing: simply build or release and deploy to a static host, and use the interface to create a backend and log into it
-    
